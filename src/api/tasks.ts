@@ -3,7 +3,7 @@ import { type Expense } from "../interfaces/Expenses.interfaces";
 const BASE_URL = "http://localhost:3000/api/expenses";
 
 export const getExpenses = async (): Promise<Expense[]> => {
-  // TODO: completar fetch GET /expenses
+  
   return Promise.reject("getExpenses no implementado");
 };
 
